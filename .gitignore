@@ -1,0 +1,34 @@
+# --- Python / notebooks ---
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# --- Node / frontend ---
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# --- Environment variables ---
+.env
+
+# --- Logs ---
+*.log
+
+# --- Raw dataset (download separately, see README) ---
+notebooks/data/*.csv
+
+# --- Intermediate / generated files from the notebooks ---
+notebooks/house_prices_clean.csv
+notebooks/locations.json
+notebooks/model_metadata.json
+
+# --- Editor / OS ---
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+house-price-project/
+notebooks/data/dataset.xls

@@ -1,0 +1,19 @@
+{
+  "uses_log1p": false,
+  "sklearn_version": "1.8.0",
+  "numeric_features": [
+    "carpet_area_sqft",
+    "floor_num",
+    "bathroom",
+    "balcony",
+    "car_parking"
+  ],
+  "categorical_features": [
+    "location_grouped",
+    "Furnishing",
+    "Transaction",
+    "Ownership",
+    "facing"
+  ],
+  "best_model": "RandomForestRegressor (raw)"
+}
